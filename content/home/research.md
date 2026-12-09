@@ -26,7 +26,7 @@ weight = 20
 
 <div style="padding-left: 4em; text-indent: -4em;">
 
-<p>“State Politics in the Early Republic and the Development of the American Executive: Representation, Party Politics, and Executive Selection Mechanisms 1788-1832.” With Aric Gooch (2025). Conditional Acceptance at the Journal of the Early Republic.</p>
+<p>“State Politics in the Early Republic and the Development of the American Executive: Representation, Party Politics, and Executive Selection Mechanisms 1788-1832.” With Aric Gooch. Conditional Acceptance at the Journal of the Early Republic.</p>
 
 <p>"Unlimited Power: Energy Policy, State Politics, and Multistate Litigation against the Federal Government." (2025). Invited for special issue: Annual Review of Federalism. Publius: The Journal of Federalism. </p>
 
