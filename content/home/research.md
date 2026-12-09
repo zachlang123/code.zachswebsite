@@ -26,13 +26,19 @@ weight = 20
 
 <div style="padding-left: 4em; text-indent: -4em;">
 
-<p> "Unlimited Power: Energy Policy, State Politics, and Multistate Litigation against the Federal Government." (2025). Invited for special issue: Annual Review of Federalism. Publius: The Journal of Federalism. </p>
+<p>“State Politics in the Early Republic and the Development of the American Executive: Representation, Party Politics, and Executive Selection Mechanisms 1788-1832.” With Aric Gooch (2025). Conditional Acceptance at the Journal of the Early Republic.</p>
+
+<p>"Unlimited Power: Energy Policy, State Politics, and Multistate Litigation against the Federal Government." (2025). Invited for special issue: Annual Review of Federalism. Publius: The Journal of Federalism. </p>
 
 <p>“Lessons from Dragons: Teaching Political Science with HBO’s House of the Dragon.” With Ronnie Olesker (2024). Journal of Political Science Education. </p>
 
 <h2>Book Chapters</h2>
 
 <div style="padding-left: 4em; text-indent: -4em;">
+
+<p>How Liberty Dies: The Politics of the Prequel Era in Politics and the Empire (Forthcoming 2027) edited by James Endersby and Steven Galatas. Bloomsbury Publishing.</p>
+
+<p>Rebel Scum? Resistance, Rebellion, and Civil War in the Star Wars Universe in Politics and the Empire (Forthcoming 2027) edited by James Endersby and Steven Galatas. Bloomsbury Publishing.</p>
 
 <p>Red Tape: A Bureaucratic Politics Game in Beating the Clock: The Power of Short Games and Active Learning in the Political Science Classroom (Forthcoming 2025) edited by Mark Harvey, James Fielder, Ryan Gibb, and Derek Glasgow. Taylor and Francis: Routledge Press. </p>
 
