@@ -14,14 +14,15 @@ organizations:
   # url: https://andersonuniversity.edu/faculty-directory/jsf/jet-engine/tax/departments:584/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include federalism, the Constitution, and the Scholarship of Teaching and Learning.
+bio: My research interests include the Constitution, federalism, and the Scholarship of Teaching and Learning.
 
 # Interests to show in About widget
 Interests:
 - The Constitution
+- State Politics & Policy
 - Federalism 
 - Judicial Process and Politics
-- American Political Thought (1755-1825)
+- American Political Thought (1765-1825)
 
 # Education to show in About widget
 education:
@@ -68,8 +69,8 @@ social:
 highlight_name: false
 ---
 
-I am an Assistant Professor of Political Science at Anderson University. Before moving to South Carolina, I received my Ph.D. from the University of Missouri where I was also a PhD fellow at the Kinder Institute on Constitutional Democracy. My subfields are American politics and public policy. There are two veins of my research: one that focusses on federalism and the Constitution, and one that focusses on the Scholarship of Teaching and Learning.
+I am an Assistant Professor of Political Science at Anderson University. Before moving to South Carolina, I received my Ph.D. from the University of Missouri where I was a PhD fellow at the Kinder Institute on Constitutional Democracy. My subfields are American politics and public policy. There are two veins of my research: one that focusses on the Constitution and federalism, and one that focusses on the Scholarship of Teaching and Learning.
 
 You can download a copy of my Curriculum Vitae {{< staticref "Lang_CV.pdf" "newtab" >}}here{{< /staticref >}}.
 
-I was born and raised in the “Hereford Zone,” a rural, agriculture-heavy area outside of Baltimore, Maryland. I was interested in social studies and teaching from a young age. When I’m not prepping for classes or doing research, you can usually find me out running, out with friends, or inside playing through a new video game…a good day is a combination of all three.
+I was born and raised in the “Hereford Zone,” a rural, agricultural area in Baltimore County, Maryland. I was interested in social studies and teaching from a young age. When I’m not prepping for classes or doing research, you can usually find me out running, out with friends, or inside playing through a new video game…a good day is a combination of all three.
